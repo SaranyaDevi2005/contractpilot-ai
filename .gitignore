@@ -1,0 +1,19 @@
+# ---------- Python / Backend ----------
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ---------- Secrets (NEVER commit these) ----------
+.env
+*.env
+
+# ---------- Node / Frontend ----------
+node_modules/
+dist/
+build/
+
+# ---------- Editor / OS files ----------
+.vscode/
+.DS_Store
+Thumbs.db
